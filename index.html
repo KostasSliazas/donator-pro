@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <title>Donator Pro — Your Official Karma Upgrade</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="./css/main.css">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Goldman&family=Kumbh+Sans:wght@400&display=swap" rel="stylesheet">
+    <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png">
+    <link rel="manifest" href="site.webmanifest">
+  </head>
+  <body>
+    <div class="wrapper">
+      <header id="header">
+        <a href="/"><span>DONATOR PRO</span><span id="logo"></span></a>
+        <canvas id="canvas"></canvas>
+      </header>
+      <div class="toggle-btn" id="menu"></div>
+      <div class="nav">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="faq.html">FAQ</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+          <li><a href="our-works.html">Our Works</a></li>
+        </ul>
+      </div>
+      <main class="container">
+        <article class="block">
+          <h1>Donator Pro — Your Official Karma Upgrade</h1>
+          <div class="block">
+            <div class="box">
+              <p>
+                Hey! You’re literally one spin away from feeling unreasonably good about
+                yourself. It’s way more fun than a normal donate button, and it keeps us
+                making cool stuff—while slightly delaying our career as full-time instant
+                noodle critics.
+              </p>
+              <p>
+                <strong>No hidden fees</strong>—just a genuine thank-you, +1000 karma points,
+                and our sincere gratitude for keeping the coffee mug dangerously full.
+              </p>
+              <div class="text-center">
+                You can even choose what to choose.
+              </div>
+            </div>
+          </div>
+          <div class="wheel-app">
+            <button type="button" id="toggle" class="wheel-btn">
+              Pick my own karma
+            </button>
+            <div class="navw">
+              <input type="checkbox" id="spin" value="spin">
+              <label for="spin" id="labels" class="arrow">Spin the wheel</label>
+              <button id="paypal-btn" type="button" class="invisible" disabled>Donate</button>
+              <nav class="wheel-nav">
+                <ul class="wheel-list">
+                  <li><span data-amount="1">$1</span></li>
+                  <li><span data-amount="2">$2</span></li>
+                  <li><span data-amount="5">$5</span></li>
+                  <li><span data-amount="7">$7</span></li>
+                  <li><span data-amount="13">$13</span></li>
+                  <li><span data-amount="20">$20</span></li>
+                  <li><span data-amount="50">$50</span></li>
+                </ul>
+              </nav>
+              <div id="text-wrap" class="padding hide">
+                <div class="inner">
+                  <button type="button" id="close" aria-label="Close" title="Close"></button>
+                  <label for="text-input">Paste/write your list here separated by whitespace. For the
+                    best experience write less than 50 words.</label>
+                  <textarea id="text-input" rows="7" cols="30">$1&#13;$2&#13;$5&#13;$7&#13;$13&#13;$20&#13;$50</textarea>
+                  <button type="button" id="ok" class="wheel-btn">OK</button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </article>
+        <aside>
+          <div class="block">
+            <div class="box padding-bottom">
+              <p class="text-center">
+                Watch those bubbles: <em>puf, puf, puf</em> — just like money leaving your account.
+                Sharing adds <strong>+50000 karma</strong> without popping your wallet.
+              </p>
+              <div class=" share-wrap">
+                <button type="button" class="share-btn" data-share="x">Share on X</button>
+                <button type="button" class="share-btn" data-share="facebook">Facebook</button>
+                <button type="button" class="share-btn" data-share="whatsapp">WhatsApp</button>
+                <button type="button" class="share-btn" data-share="copy">Copy link</button>
+              </div>
+            </div>
+          </div>
+          <div class="block padding-bottom">
+            <div class="box padding-bottom">
+              <h1>Finally,</h1>
+              <p>
+                a chance to fulfill that secret childhood dream — just giving your
+                money away on the internet. Hurry before you change your mind.
+              </p>
+              <div class="direction-right">
+                <a href="https://www.paypal.com/donate?hosted_button_id=TFEXXCXM48T4Y" target="_blank" rel="noopener noreferrer" class="donate-btn btn">
+                  Donate now
+                </a>
+              </div>
+            </div>
+          </div>
+        </aside>
+      </main>
+      <footer>&copy; 2020 by Kostas Šliažas</footer>
+    </div>
+    <script src="js/script.js" defer></script>
+  </body>
+</html>
